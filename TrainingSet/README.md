@@ -44,6 +44,7 @@ La seguente riporta i valori corretti letti a mano dalle etichette
 | 19_P_... | Poste               | Arrivi    | Amazon      | SI                     | RTZF259D90377978          |                   | PIERLUIGI PIERINI   |
 | 20_P_... | Poste               | Arrivi    | Amazon      | SI                     | RTZF239C65118791          |                   | PIERLUIGI PIERINI   |
 | 21_P_... | Poste               | Arrivi    | Amazon      | SI                     | RTZF238D92083019          |                   | PIERLUIGI PIERINI   |
+| 22_P_... | Poste               | Arrivi    | Shein       | SI                     | RTZ5P63D70095094          |                   | Sofia Tinca         |
 
 I pacchi in arrivo presso "ricevitoria 1660" hanno l'indicazione della ricevitoria nell'etichetta
 
